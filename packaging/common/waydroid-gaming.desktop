@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Waydroid Gaming
+Comment=Native Linux Android Gaming Emulator powered by Waydroid
+Exec=/usr/bin/waydroid-gaming
+Icon=waydroid-gaming
+Terminal=false
+Type=Application
+Categories=Game;Emulator;
+StartupNotify=true
+Keywords=android;gaming;waydroid;emulator;keymapper;

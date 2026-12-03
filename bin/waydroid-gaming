@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Waydroid Gaming Launcher Script
+set -e
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+export PYTHONPATH="${SCRIPT_DIR}:${PYTHONPATH}"
+export QT_QPA_PLATFORMTHEME="generic"
+export QT_QPA_PLATFORM="${QT_QPA_PLATFORM:-xcb}"
+export QT_XCB_GL_INTEGRATION="xcb_egl"
+
+# Use system python3 with native system Qt6 compositor
+PYTHON_EXEC="python3"
+
+exec "${PYTHON_EXEC}" -m waydroid_gaming.app "$@"

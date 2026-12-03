@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "waydroid-gaming"
+version = "1.0.0"
+description = "Native Linux Android Gaming Emulator powered by Waydroid, Qt6 Wayland Compositor, and scrcpy Keymapper."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Benjamin Duarte" }]
+requires-python = ">=3.10"
+dependencies = [
+    "PyQt6>=6.5.0",
+    "psutil>=5.9.0",
+]
+
+[project.urls]
+Homepage = "https://www.benjaminduarte.lat"
+
+[project.scripts]
+waydroid-gaming = "waydroid_gaming.app:create_application"
+
+[tool.setuptools.packages.find]
+include = ["waydroid_gaming*"]
